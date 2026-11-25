@@ -1,0 +1,9 @@
+rg_name = "Bharath-RG"
+loc-name = "east US"
+vnet-name = "Bharath-vnet"
+ipaddress = ["10.1.0.0/16"]
+subnet-name = "Bharath-subnet"
+subnet-ip = ["10.1.1.0/24"]
+pip-name = "Bharath-pip"
+NIC-name = "Bharath-NIC"
+nsg-name = "Bharath-NSG"
