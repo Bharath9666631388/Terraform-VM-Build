@@ -94,6 +94,6 @@ resource "azurerm_linux_virtual_machine" "my_terraform_vm" {
   computer_name  = "vm-777"
   admin_username = "azadmin"
   disable_password_authentication = false 
-  admin_password = "Bharath@12345"
+ 
 
 }
