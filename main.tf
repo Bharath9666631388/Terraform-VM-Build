@@ -1,12 +1,3 @@
-# Provider block authentication & authorization
-provider "azurerm" {
-  features {}
-
-  client_id       = "626a608c-b7bd-4273-a869-32d81884e59f"
-  client_secret   = "HHa8Q~GFV.rJe-w1rDQYvXBNoA559PXkbhzXbdkP"
-  tenant_id       = "2dd5888f-4c2c-4a44-9f9b-c8adda8eb5ea"
-  subscription_id = "3f90e757-e9ec-4a40-95af-7df51b6e792a"
-}
 #resource group creation
 resource "azurerm_resource_group" "RG-11" {
     name = var.rg_name
